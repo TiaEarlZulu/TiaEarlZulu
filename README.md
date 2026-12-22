@@ -1,7 +1,7 @@
 # Hi, I'm Tia Earl Zulu
 
-IT Technician and CCNA student in Cape Town, South Africa.
-I learn networking, Linux administration and cyber security. I building real systems, not just reading about them.
+I am an IT Technician and CCNA student in Cape Town, South Africa.
+I learn networking, Linux administration and cyber security. I build real systems, not just reading about them.
 
 ## What I do
 - Enterprise homelab: routers, managed layer 3 switch, VLANs, firewalls, DNS filtering, VPN
@@ -24,13 +24,13 @@ Full list with verification QR codes: https://tiaearlzulu.co.za/certs.html
 ## Projects
 - Kafotokoza Family Tree - Android app to preserve family history
 - Homelab Network - VLANs for management, wireless and pen-testing
-- Network Monitoring with Grafana and prometheus
+- Network Monitoring with Grafana and Prometheus
 - Ubuntu Server management
 - Network device hardening
 
 ## Connect
 - Website: https://tiaearlzulu.co.za
-- Instagram: @tiyaearlzulu
+- Instagram: [@tiyaearlzulu](https://www.instagram.com/tiyaearlzulu)
 - LinkedIn: https://www.linkedin.com/in/tiyamike-earl-zulu-85a911457
 - Email: tiyaearlzulu@gmail.com
 
