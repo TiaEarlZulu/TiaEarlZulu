@@ -1,7 +1,7 @@
 # Hi, I'm Tia Earl Zulu
 
-I am an IT Technician and CCNA student in Cape Town, South Africa.
-I learn networking, Linux administration and cyber security. I build real systems, not just reading about them.
+I am an IT Technician and CCNA student in Cape Town, South Africa. I learn Networking, Linux administration and Cyber security. 
+I build systems, not just read about them.
 
 ## What I do
 - Enterprise homelab: routers, managed layer 3 switch, VLANs, firewalls, DNS filtering, VPN
