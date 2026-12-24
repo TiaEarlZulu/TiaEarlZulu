@@ -1,4 +1,4 @@
-# Hi, I'm Tia Earl Zulu
+# Hi, I'm Tiyamike Earl Zulu
 
 I am an IT Technician and CCNA student. I learn Networking, Linux administration and Cyber security. 
 I build systems, not just read about them.
